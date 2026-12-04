@@ -47,7 +47,7 @@ MaLoW gives vision-language models a memory of earlier observations through evol
 
 
 ## Updates
-- **Nov 26, 2026:** Added [Training code](docs/video_training.md) and release the [MaLoW-Instruct](https://huggingface.co/datasets/zhuomingliu/MaLoW-Instruct).
+- **Nov 26, 2026:** Added [Training code](docs/video_training.md) and released the [MaLoW-Instruct](https://huggingface.co/datasets/zhuomingliu/MaLoW-Instruct).
 - **Oct 30, 2026:** Added support for MaLoW with text-based memory evaluation. See the [evaluation guide](docs/malow_w_text_summary_evaluation.md).
 - **Oct 15, 2026:** Released the [checkpoints](#checkpoints) and [evaluation code](#evaluation).
 
