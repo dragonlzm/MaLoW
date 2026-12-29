@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-29",
+  "models": [
+    {
+      "repo_id": "zhuomingliu/MaLoW-Qwen3-VL-4B-Last8s",
+      "downloads_30d": 43,
+      "downloads_all_time": 131,
+      "observed_at": "2026-12-29T17:20:39.278906+00:00"
+    },
+    {
+      "repo_id": "zhuomingliu/MaLoW-Qwen3.5-0.8B",
+      "downloads_30d": 25,
+      "downloads_all_time": 111,
+      "observed_at": "2026-12-29T17:20:39.315915+00:00"
+    },
+    {
+      "repo_id": "zhuomingliu/MaLoW-Qwen3.5-2B",
+      "downloads_30d": 28,
+      "downloads_all_time": 91,
+      "observed_at": "2026-12-29T17:20:39.352478+00:00"
+    },
+    {
+      "repo_id": "zhuomingliu/MaLoW-Qwen3.5-4B",
+      "downloads_30d": 24,
+      "downloads_all_time": 99,
+      "observed_at": "2026-12-29T17:20:39.390423+00:00"
+    },
+    {
+      "repo_id": "zhuomingliu/MaLoW-Qwen3.5-4B-Last4s",
+      "downloads_30d": 12,
+      "downloads_all_time": 70,
+      "observed_at": "2026-12-29T17:20:39.430660+00:00"
+    },
+    {
+      "repo_id": "zhuomingliu/MaLoW-Qwen3.5-9B",
+      "downloads_30d": 25,
+      "downloads_all_time": 104,
+      "observed_at": "2026-12-29T17:20:39.466632+00:00"
+    }
+  ]
+}
